@@ -24,7 +24,6 @@ public class ArbolFamilia {
         this.raiz = raiz;
     }
 
-    
     public int altura(Nodo n) {
         if (n == null) {
             return 0;
@@ -38,7 +37,7 @@ public class ArbolFamilia {
         }
     }
 
-    )
+
     public int contarHojas(Nodo n) {
         if (n == null) {
             return 0;
@@ -49,7 +48,7 @@ public class ArbolFamilia {
         return contarHojas(n.getIzquierda()) + contarHojas(n.getDerecha());
     }
 
-    
+
     public boolean esBalanceado(Nodo n) {
         if (n == null) {
             return true;
@@ -64,7 +63,7 @@ public class ArbolFamilia {
         return false;
     }
 
-    
+
     public void inorden(Nodo n) {
         if (n != null) {
             inorden(n.getIzquierda());
