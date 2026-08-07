@@ -15,7 +15,6 @@ public class Principal {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-        //Caso #2: Red de Transporte Urbano
         Grafo g = new Grafo(new String[]{"A", "B", "C", "D", "E"});
 
         //conexiones con su peso en kilometros
