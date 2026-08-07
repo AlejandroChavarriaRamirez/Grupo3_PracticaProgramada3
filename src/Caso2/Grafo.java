@@ -14,7 +14,7 @@ public class Grafo {
         matriz = new int[nodos.length][nodos.length];
     }
 
-    //devuelve la posicion de un nodo dentro del arreglo
+
     private int indice(String nodo) {
         for (int i = 0; i < nodos.length; i++) {
             if (nodos[i].equals(nodo)) {
@@ -24,12 +24,12 @@ public class Grafo {
         return -1;
     }
 
-    //agrega la arista con su peso solo en un sentido (grafo dirigido)
+
     public void agregarConexion(String origen, String destino, int peso) {
         matriz[indice(origen)][indice(destino)] = peso;
     }
 
-    //muestra la matriz de adyacencia
+
     public void mostrarMatriz() {
         System.out.println("Matriz de Adyacencia (0 = sin conexion)");
         for (int i = 0; i < nodos.length; i++) {
@@ -40,7 +40,7 @@ public class Grafo {
         }
     }
 
-    //algoritmo de Dijkstra: muestra la ruta mas corta y su distancia
+
     public void dijkstra(String origen, String destino) {
         int n = nodos.length;
         int distancia[] = new int[n];
@@ -72,7 +72,7 @@ public class Grafo {
             }
         }
 
-        //se arma la ruta desde el destino hacia atras
+
         int i = indice(destino);
         String ruta = nodos[i];
         while (previo[i] != -1) {
